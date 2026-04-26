@@ -1,0 +1,32 @@
+package com.designpatterns.strategy15;
+
+//Client code
+public class StrategyPattern1 {
+
+	public static void main(String[] args) {
+		System.out.println("***Strategy Pattern Demo***");
+		Vehicle5 vehicleContext=new Boat8();
+		vehicleContext.showMe();
+		vehicleContext.showTransportMedium();
+		System.out.println("________");
+
+		vehicleContext=new Aeroplane7();
+		vehicleContext.showMe();
+		vehicleContext.showTransportMedium();		
+		
+		/*
+		 * System.out.println("________");
+		//Additional code to explain the answer of question no 3 in the "Q&A session
+		vehicleContext=new SpecialVehicle();
+		vehicleContext.showMe();
+		vehicleContext.showTransportMedium();
+		System.out.println("- - - - -");
+		//Changing the behavior of Special vehicle
+		vehicleContext.setTransportMedium(new WaterTransport());
+		vehicleContext.showTransportMedium();
+		*/
+		
+
+	}
+
+}
